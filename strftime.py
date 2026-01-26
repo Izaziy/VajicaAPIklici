@@ -52,9 +52,7 @@ for country in countries:
             if date.weekday() < 5:  # ponedeljek (0) do petek (4)
                 count += 1
 
-    
     results[name] = count
-
 
 top = max(results, key=results.get)
 print(f"Država z največ praznikov na delovni dan: {top}")
